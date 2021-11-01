@@ -1,3 +1,9 @@
+```
+$ yarn install
+```
+
+edit
+
 ```bash
 $ npm run build
 $ git add .
